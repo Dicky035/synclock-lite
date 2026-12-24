@@ -1,0 +1,6 @@
+beat,speaker,line,image,subtitle,tts_text,sfx,start,end
+1,Narrator,"Your hook line, spoken in the first two seconds","The exact picture that must be on screen while this line is heard","Your hook line, spelled for viewers",,,0.0,3.0
+2,Narrator,"First fact","Picture for the first fact","First fact",,,3.0,8.0
+3,Narrator,"Second fact","Picture for the second fact","Second fact",,,8.0,13.0
+4,Narrator,"Twist or payoff","Picture for the twist","Twist or payoff",,,13.0,20.0
+5,Narrator,"Loop ending and specific call to action naming the next topic","Picture that loops back to the hook","Loop ending and call to action",,,20.0,27.0
