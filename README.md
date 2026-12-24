@@ -37,6 +37,9 @@ Viewers leave in the first seconds, and you re-render blind.
 
 ## What's in this repo (free)
 
+- [`SKILL.md`](SKILL.md) — the SyncLock Lite agent skill: the same
+  checklist as a procedure an AI agent (Claude Code, Codex, Cursor, or
+  similar) can follow step by step.
 - [`CHECKLIST.md`](CHECKLIST.md) — the full sync checklist to run before
   every delivery.
 - [`templates/beat-sheet.csv`](templates/beat-sheet.csv) — beat-sheet
@@ -60,7 +63,7 @@ or similar) plus Python QC scripts that extract a frame at every subtitle
 midpoint, measure loudness/silence per segment, and diff subtitle text
 against your beat sheet — so the audit produces a report instead of a guess.
 
-- Agensi: https://www.agensi.io/creator/dikilesmana
+- Agensi ($12, live): https://www.agensi.io/skills/synclock-explainer-video-sync-qc-for-ai-agents
 - PromptBase: https://promptbase.com/profile/dickylesmaniac
 
 You need Python 3.10+ and ffmpeg for the QC scripts, and your own licensed
